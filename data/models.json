@@ -1,0 +1,40 @@
+[
+  {
+    "id": "008b717d-974d-4319-8785-9c0761fde26a",
+    "name": "quaternius cc0 male character 1354",
+    "category": "human",
+    "fileName": "quaternius_cc0-male-character-1354.glb",
+    "fileSize": 1235036,
+    "url": "/api/models/008b717d-974d-4319-8785-9c0761fde26a/file",
+    "scale": 1,
+    "rotationX": 0,
+    "rotationY": 0,
+    "rotationZ": 0,
+    "heightOffset": 0,
+    "speed": 1,
+    "handling": 1,
+    "enabled": true,
+    "triangleCount": 7960,
+    "createdAt": 1798710168375,
+    "updatedAt": 1798710170775
+  },
+  {
+    "id": "bb0893ee-8a3f-45d1-95c7-d10f54368411",
+    "name": "chevrolet corvette c7 stingray pre release",
+    "category": "car",
+    "fileName": "chevrolet_corvette_c7_stingray_pre-release.glb",
+    "fileSize": 2581400,
+    "url": "/api/models/bb0893ee-8a3f-45d1-95c7-d10f54368411/file",
+    "scale": 1.05,
+    "rotationX": 0,
+    "rotationY": 1,
+    "rotationZ": 1,
+    "heightOffset": 0.05,
+    "speed": 1,
+    "handling": 1,
+    "enabled": true,
+    "triangleCount": 27171,
+    "createdAt": 1798709530263,
+    "updatedAt": 1798710111490
+  }
+]

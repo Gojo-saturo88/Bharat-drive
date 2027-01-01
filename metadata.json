@@ -1,0 +1,6 @@
+{
+  "name": "Bharat Drive",
+  "description": "Open-world India multiplayer driving game with connected city streets, bazaar lanes, riverside ghats, highways, village fields, mountain passes, live rooms, voice chat, and custom vehicles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

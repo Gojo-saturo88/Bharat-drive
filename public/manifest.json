@@ -1,0 +1,10 @@
+{
+  "name": "Bharat Drive",
+  "short_name": "Bharat Drive",
+  "description": "Open-world India multiplayer driving game.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0B0E14",
+  "theme_color": "#0B0E14"
+}
